@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Start free today</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="auth.css">
+</head>
+<body>
+<main>
+<div class="left">
+<a href="index.html">
+<img class="logo" src="assets/logo.png" alt="DrillDown Technology">
+</a>
+<form>
+<h1>Start free today</h1>
+<p class="sub">5 free licenses included. No credit card required.</p>
+<button type="button" class="google">
+<img src="assets/google.png" alt="">Continue with Google</button>
+<p class="or">or continue with email</p>
+<label>Full name</label>
+<input type="text" placeholder="Full name"  required>
+<label>Email</label>
+<input type="email" placeholder="you@email.com"  required>
+<label>Password</label>
+<div class="pw">
+<input type="password" placeholder="Create a password" id="pw" minlength="8" required>
+<button type="button" onclick="pw.type=pw.type=='password'?'text':'password';this.textContent=pw.type=='text'?'Hide':'Show'">Show</button>
+</div>
+<small>At least 8 characters.</small>
+<label class="check">
+<input type="checkbox" required>
+<span>I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>.</span>
+</label>
+<button class="go">Create free account</button>
+<p class="alt">Already have an account? <a href="signin.html">Sign in</a>
+</p>
+</form>
+</div>
+<div class="right">
+<div>
+<span class="pill">Process Diagramming, Reinvented</span>
+<h2>Start free. Scale simply.</h2>
+<p>No feature gates. No complicated tiers. Just your first five users on us and a flat per-user rate after that.</p>
+<ul>
+<li>5 user licenses included</li>
+<li>Unlimited diagrams</li>
+<li>AI diagram generation</li>
+<li>DrillDowns &amp; filtering</li>
+<li>Real-time collaboration</li>
+</ul>
+</div>
+</div>
+</main>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Welcome back</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="auth.css">
+</head>
+<body>
+<main>
+<div class="left">
+<a href="index.html">
+<img class="logo" src="assets/logo.png" alt="DrillDown Technology">
+</a>
+<form>
+<h1>Welcome back</h1>
+<p class="sub">Sign in to your DrillDown account to keep building.</p>
+<button type="button" class="google">
+<img src="assets/google.png" alt="">Continue with Google</button>
+<p class="or">or continue with email</p>
+<label>Email</label>
+<input type="email" placeholder="you@email.com"  required>
+<div class="row">
+<label>Password</label>
+<a href="#">Forgot password?</a>
+</div>
+<div class="pw">
+<input type="password" placeholder="Enter your password" id="pw"  required>
+<button type="button" onclick="pw.type=pw.type=='password'?'text':'password';this.textContent=pw.type=='text'?'Hide':'Show'">Show</button>
+</div>
+<label class="check">
+<input type="checkbox">Remember me</label>
+<button class="go">Sign in</button>
+<p class="alt">Don’t have an account? <a href="signup.html">Start free</a>
+</p>
+</form>
+</div>
+<div class="right">
+<div>
+<span class="pill">Process Diagramming, Reinvented</span>
+<h2>Every layer of your<br>process. Finally visible.</h2>
+<p>Build, annotate, and filter process flow diagrams together — so the diagram everyone sees is the diagram they actually need.</p>
+<div class="mock">
+<p>
+<b class="dots">
+<i>
+</i>
+<i>
+</i>
+<i>
+</i>
+</b> New Product Launch — Q3 Process</p>
+<div class="board">
+<div class="canvas">
+<div class="nodes">
+<span class="node r">Ideation<i>3</i>
+</span>
+<span class="node on r">Design Review<i>5</i>
+</span>
+<span class="node d">Dev Sprint<i>2</i>
+</span>
+<span class="node add">+ Add layer</span>
+<span class="node r">Launch</span>
+<span class="node ">QA Sign-off<i>4</i>
+</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</body>
+</html>
